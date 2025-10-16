@@ -1,0 +1,49 @@
+.container {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  width: 70%;
+  margin: 20px auto;
+}
+
+.day {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #f9f9f9;
+  transition: 0.2s;
+}
+
+.day:hover {
+  background-color: #e6f0ff;
+}
+
+.day.selected {
+  background-color: palevioletred;
+  color: white;
+  font-weight: bold;
+}
+
+.day.event {
+  background-color: #b3e5fc;
+}
+
+.events {
+  margin-top: 20px;
+}
+
+.event-card {
+  border: 1px solid green;
+  border-radius: 6px;
+  padding: 10px;
+  margin: 5px auto;
+  width: 60%;
+  background: lightcoral;
+}
